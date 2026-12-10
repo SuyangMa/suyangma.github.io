@@ -585,7 +585,10 @@ body strong {
   font-family: var(--font-mono);
   font-size: var(--text-sm);
   font-weight: 600;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
 }
 .publication-pdf:hover {
   text-decoration: underline;
