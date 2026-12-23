@@ -580,7 +580,7 @@ body strong {
   margin-inline-start: 0.6em;
   white-space: nowrap;
 }
-.publication-pdf {
+.publication-resource-link {
   color: var(--color-accent-hover);
   font-family: var(--font-mono);
   font-size: var(--text-sm);
@@ -590,7 +590,7 @@ body strong {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
-.publication-pdf:hover {
+.publication-resource-link:hover {
   text-decoration: underline;
   text-decoration-color: currentColor;
 }

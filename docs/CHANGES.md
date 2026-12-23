@@ -150,3 +150,10 @@
 - Identity checked against DOI 10.1360/SSI-2026-0127 and the six authors. SHA256: 0d331e488c2a8a014041741e96311c00929f8a7c8fc47aa29d7932c194f7eaad.
 - Retained the title's DOI destination and all existing publication metadata. Weave has no PDF or other added resource links.
 - Previous production commit: 5dfb9a4f4ba9d8ac14b65b7538935064e81c9dd2.
+
+## 2026-12-23: Weave open-source repository link
+
+- Added [Code] after Weave's conference/year line in both languages, linking to the owner-provided public repository https://github.com/SuyangMa/Weave.
+- Shared the existing PDF resource-link styling: warm accent, persistent underline and compact inline placement. External code links open in a separate tab.
+- Preserved the SSI PDF link and all paper metadata; no Weave PDF or publication link was added.
+- Previous production commit: 273fd6c52ef34a5a3b14335970b8b5112a34e85e.

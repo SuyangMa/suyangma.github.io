@@ -54,6 +54,8 @@ type Paper = {
   link?: string;
   /** Site-hosted paper PDF, opened in a separate tab. */
   pdf?: string;
+  /** Public source-code repository. */
+  code?: string;
   authors: string;
   journal?: string;
   conference?: string;
@@ -151,9 +153,17 @@ const pubSections = (publications.sections as PubSection[]);
                       {paper.pdf && (
                         <span class="publication-resource">
                           <span aria-hidden="true">|</span>{" "}
-                          <a class="publication-pdf" href={paper.pdf} target="_blank" rel="noopener noreferrer"
+                          <a class="publication-resource-link publication-pdf" href={paper.pdf} target="_blank" rel="noopener noreferrer"
                             title={locale === "en" ? "Read PDF (accepted manuscript)" : "阅读 PDF（录用稿）"}
                             aria-label={`${paper.title} (PDF)`}>[PDF]</a>
+                        </span>
+                      )}
+                      {paper.code && (
+                        <span class="publication-resource">
+                          <span aria-hidden="true">|</span>{" "}
+                          <a class="publication-resource-link publication-code" href={paper.code} {...externalLinkAttrs(paper.code)}
+                            title={locale === "en" ? "View source code on GitHub" : "在 GitHub 查看开源代码"}
+                            aria-label={`${paper.title} (Code)`}>[Code]</a>
                         </span>
                       )}
                     </div>
